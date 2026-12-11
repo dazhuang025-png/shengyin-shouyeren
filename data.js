@@ -42,6 +42,14 @@ window.SITE_DATA={
    "scene": "信仰・人生訪談",
    "lyrics": "我們無法領悟你說的真理\n也不能行在你的旨意之中\n就像天空的雲朵變幻不定\n來去匆匆，忽暗忽明\n\n我們模仿你所有的創造\n企影象你一樣造物不停\n卻好似西西弗斯推石上山\n千辛萬苦，徒勞無功\n\n但那撥絃的手從未停歇\n在空虛與歲月的罅隙中\n反反覆覆地奏響\n奇異美妙的恩典之聲\n\n我們竭力探求世間永珍\n大地上的事物依舊朦朧\n我們看不清死亡的面目\n也不懂得那份愛的沉重\n\n我們像一個渴望行善的孩童\n卻總是不斷跌入罪錯的泥濘\n膽戰心驚地等待你的責罰\n你卻蹲下身來，仔細地擦淨\n我們髒汙的面容\n\n遠遠傳來溫柔優美的歌聲\n那是自由與希望的象徵\n在每一次坎坷起伏的裂縫\n歌聲先於我們，抵達了永恆\n\n那撥絃的手從未停歇\n在空虛與歲月的罅隙中\n反反覆覆地奏響\n奇異美妙的恩典之聲\n\n遠遠傳來溫柔優美的歌聲\n那是自由與希望的象徵\n在每一次坎坷起伏的裂縫\n歌聲先於我們，抵達了永恆\n\n歌聲先於我們，已經抵達了永恆……",
    "intro": "歌聲先於我們，抵達了永恆。這首算是我的主題歌。"
+  },
+  {
+   "title": "Eternity and a Day",
+   "sub": "獻給瓊・貝茲 85 歲生日",
+   "scene": "紀念・英文歌",
+   "lyrics": "Yes, I love you deeply\nUnlike diamonds and rust\nWeighing gains and losses in reality\nIf the past isn't clear enough\nIt's because the future is still shrouded in mist\nI want to tell you\nHow much I miss the whole world\nHow much I miss those beautiful times\nNow, your head is covered in snow\nYour voice\nNo longer shines as it once did\nSo what?\n\nYes, I love you deeply\nThe guitar in your hands\nYour once cascading black hair\nYour burning gaze\nYour heartfelt singing\nSeemingly capable of burning the soul\nYou gently walk onto the stage\nLike an ancient cheer\nMoonlight flows from your hands\nLike a clear spring washing away the tangled past\nLetting all the heavy yesterdays\nShake off in the wind\nTurning into a light legend\n\nHow passionate we were then\nLike your sapphire blue eyes\nCapturing the dawn of the whole world\nYes, I love you deeply\nEven if rust has climbed the doorway of eternity\nEven if time has corroded the strings\nAs long as you still sing\nThat day will be forever free",
+   "intro": "很多人喜歡的一首。只要你還唱，那一天就永遠自由。",
+   "audio": "eternity"
   }
  ],
  "songs": [
@@ -124,6 +132,11 @@ window.SITE_DATA={
    "title": "朋友，時間已經不多",
    "cat": "人生",
    "lyrics": "朋友，時間已經不多\n要快樂你就趕緊\n沒時間痛苦了\n要信仰你也要抓緊\n沒時間懷疑了\n要悔改你就快點吧\n沒時間猶豫了\n\n你流浪的太久\n是時候回家了\n你放浪形骸的足夠\n是時候停下腳步了\n你迷惘的太久\n是時候找到方向了\n你憤怒的太久\n是時候平靜了\n你抱怨的太久\n是時候解脫了\n\n朋友 時間已經不多！\n死亡等在前方！\n朋友 時間已經不多！\n死亡等在前方！\n\n你咒罵的太多\n是時候讚美了\n你驕傲的太久\n是時候低下高昂的頭顱了\n你索取的太多\n是時候奉獻了\n你苦毒的太久\n是時候放下嫉妒了\n你思索的太久\n是時候放空自己了\n你拒絕的太多\n是時候接受一切了\n要愛就放膽去愛吧\n沒時間去恨了\n\n死亡等在前方\n死亡等在前方\n你揮霍得太多\n是時候珍惜了\n你幻想的太多\n是時候面對真實了\n你跪下的日子太久\n是時候站起來了\n你恐懼的太長\n是時候勇敢一點了\n你破壞的太多\n是時候開始建設了\n\n要悔改你就抓緊吧\n沒有時間猶豫了\n要信仰你也要快點\n沒時間懷疑了\n因為朋友 時間已經不多\n時間已經不多……"
+  },
+  {
+   "title": "Eternity and a Day",
+   "cat": "朋友與紀念",
+   "lyrics": "Yes, I love you deeply\nUnlike diamonds and rust\nWeighing gains and losses in reality\nIf the past isn't clear enough\nIt's because the future is still shrouded in mist\nI want to tell you\nHow much I miss the whole world\nHow much I miss those beautiful times\nNow, your head is covered in snow\nYour voice\nNo longer shines as it once did\nSo what?\n\nYes, I love you deeply\nThe guitar in your hands\nYour once cascading black hair\nYour burning gaze\nYour heartfelt singing\nSeemingly capable of burning the soul\nYou gently walk onto the stage\nLike an ancient cheer\nMoonlight flows from your hands\nLike a clear spring washing away the tangled past\nLetting all the heavy yesterdays\nShake off in the wind\nTurning into a light legend\n\nHow passionate we were then\nLike your sapphire blue eyes\nCapturing the dawn of the whole world\nYes, I love you deeply\nEven if rust has climbed the doorway of eternity\nEven if time has corroded the strings\nAs long as you still sing\nThat day will be forever free"
   }
  ]
 };
