@@ -9,6 +9,14 @@ window.SITE_DATA={
    "audio": "hosea"
   },
   {
+   "title": "她在伊朗長大",
+   "sub": "紀念瑪嘉・莎塔碧",
+   "scene": "紀念・人生",
+   "lyrics": "她在伊朗長大\n德黑蘭是她的家\n她因悲痛欲絕而死\n她摯愛的人先她而去\n一個悲傷的故事\n迎來一個悲傷的結局\n\n哦，她在伊朗長大\n你在美國長大\n她愛伊朗，你愛美國\n我也愛我的祖國\n但我們難道不應該\n愛全人類嗎？\n\n但世界因種族而分裂\n但世界因國家而分裂\n但世界因政府而分裂\n但世界因東西方而分裂\n但世界因偏見而分裂\n但世界因誤解而分裂\n但世界因戰爭而分裂\n\n她在伊朗長大\n在革命與流亡之間\n她選擇了流亡\n在面紗與自由之間\n她選擇了自由\n她在伊朗長大\n她的人性與你我並無二致\n你無法理解她的信仰\n但你能尊重它嗎？\n你無法理解她所愛的人\n但你能感同身受嗎？\n\n但世界因種族而分裂\n但世界因國家而分裂\n但世界因政府而分裂\n但世界因東西方而分裂\n但世界因偏見而分裂\n但世界因誤解而分裂\n但世界因戰爭而分裂\n\n她在伊朗長大\n如今她已離我們而去\n如果你期待天堂的存在\n你是否期待\n人們在天堂裡繼續分裂？\n\n哦，她在伊朗長大\n哦，她深愛著她的國家\n哦，她給世界留下一個問題\n哦，她將答案刻在你的心裡",
+   "intro": "愛祖國之外，是否也該愛全人類。",
+   "audio": "iran"
+  },
+  {
    "title": "紙杯蛋糕",
    "sub": "給五歲的兒子",
    "scene": "親子・滿月週歲",
@@ -147,6 +155,11 @@ window.SITE_DATA={
    "title": "Eternity and a Day",
    "cat": "朋友與紀念",
    "lyrics": "Yes, I love you deeply\nUnlike diamonds and rust\nWeighing gains and losses in reality\nIf the past isn't clear enough\nIt's because the future is still shrouded in mist\nI want to tell you\nHow much I miss the whole world\nHow much I miss those beautiful times\nNow, your head is covered in snow\nYour voice\nNo longer shines as it once did\nSo what?\n\nYes, I love you deeply\nThe guitar in your hands\nYour once cascading black hair\nYour burning gaze\nYour heartfelt singing\nSeemingly capable of burning the soul\nYou gently walk onto the stage\nLike an ancient cheer\nMoonlight flows from your hands\nLike a clear spring washing away the tangled past\nLetting all the heavy yesterdays\nShake off in the wind\nTurning into a light legend\n\nHow passionate we were then\nLike your sapphire blue eyes\nCapturing the dawn of the whole world\nYes, I love you deeply\nEven if rust has climbed the doorway of eternity\nEven if time has corroded the strings\nAs long as you still sing\nThat day will be forever free"
+  },
+  {
+   "title": "她在伊朗長大",
+   "cat": "朋友與紀念",
+   "lyrics": "她在伊朗長大\n德黑蘭是她的家\n她因悲痛欲絕而死\n她摯愛的人先她而去\n一個悲傷的故事\n迎來一個悲傷的結局\n\n哦，她在伊朗長大\n你在美國長大\n她愛伊朗，你愛美國\n我也愛我的祖國\n但我們難道不應該\n愛全人類嗎？\n\n但世界因種族而分裂\n但世界因國家而分裂\n但世界因政府而分裂\n但世界因東西方而分裂\n但世界因偏見而分裂\n但世界因誤解而分裂\n但世界因戰爭而分裂\n\n她在伊朗長大\n在革命與流亡之間\n她選擇了流亡\n在面紗與自由之間\n她選擇了自由\n她在伊朗長大\n她的人性與你我並無二致\n你無法理解她的信仰\n但你能尊重它嗎？\n你無法理解她所愛的人\n但你能感同身受嗎？\n\n但世界因種族而分裂\n但世界因國家而分裂\n但世界因政府而分裂\n但世界因東西方而分裂\n但世界因偏見而分裂\n但世界因誤解而分裂\n但世界因戰爭而分裂\n\n她在伊朗長大\n如今她已離我們而去\n如果你期待天堂的存在\n你是否期待\n人們在天堂裡繼續分裂？\n\n哦，她在伊朗長大\n哦，她深愛著她的國家\n哦，她給世界留下一個問題\n哦，她將答案刻在你的心裡"
   }
  ]
 };
