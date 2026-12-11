@@ -55,3 +55,4 @@ summary{cursor:pointer;color:var(--accent);font-size:.93rem}
 footer{max-width:880px;margin:0 auto;padding:1.6rem 1.2rem 2.6rem;color:var(--muted)}
 @media(max-width:640px){h1{font-size:2rem}.nav nav{gap:.7rem}.motto{font-size:1rem}}
 .card audio{width:100%;margin:.4rem 0 .6rem}
+.play-btn{background:var(--accent,#8a5a2b);color:#fff;border:0;border-radius:999px;padding:.45rem 1.1rem;cursor:pointer;font-size:.95rem;margin:.4rem 0 .6rem}

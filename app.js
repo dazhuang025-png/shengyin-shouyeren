@@ -9,7 +9,7 @@
       + (d.sub ? '<p class="sub">'+esc(d.sub)+'</p>' : '')
       + '<p class="scene">'+esc(d.scene)+'</p>'
       + '<p class="intro">'+esc(d.intro)+'</p>'
-      + (d.audio ? '<audio controls preload="none" src="'+esc(d.audio)+'"></audio>' : '<span class="audio-pending">音檔待上傳，先看歌詞</span>')
+      + (d.audio ? '<button class="play-btn" data-audio="'+esc(d.audio)+'">▶ 試聽</button><span class="player-slot"></span>' : '<span class="audio-pending">音檔待上傳，先看歌詞</span>')
       + '<details><summary>展開歌詞</summary><p class="lyrics">'+esc(d.lyrics)+'</p></details>'
       + '</article>';
   }).join('');
@@ -38,4 +38,19 @@
     renderSongs(e.target.getAttribute('data-cat'));
   });
   renderSongs('全部');
+
+  demoList.addEventListener('click',function(e){
+    if(!e.target.classList.contains('play-btn')) return;
+    var btn=e.target, key=btn.getAttribute('data-audio').toUpperCase();
+    btn.textContent='載入中…'; btn.disabled=true;
+    var s=document.createElement('script');
+    s.src='audio-'+key.toLowerCase()+'.js';
+    s.onload=function(){
+      var slot=btn.nextElementSibling;
+      slot.innerHTML='<audio controls autoplay src="data:audio/mpeg;base64,'+window['AUDIO_'+key]+'"></audio>';
+      btn.remove();
+    };
+    s.onerror=function(){ btn.textContent='載入失敗，再試一次'; btn.disabled=false; };
+    document.head.appendChild(s);
+  });
 })();
