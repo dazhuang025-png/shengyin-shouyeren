@@ -9,7 +9,7 @@
       + (d.sub ? '<p class="sub">'+esc(d.sub)+'</p>' : '')
       + '<p class="scene">'+esc(d.scene)+'</p>'
       + '<p class="intro">'+esc(d.intro)+'</p>'
-      + (d.audio ? '<button class="play-btn" data-audio="'+esc(d.audio)+'">▶ 試聽</button><span class="player-slot"></span>' : '<span class="audio-pending">音檔待上傳，先看歌詞</span>')
+      + (d.audio ? '<button class="play-btn" data-audio="'+esc(d.audio)+'">▶ 試聽</button><span class="player-slot"></span>' : '')
       + '<details><summary>展開歌詞</summary><p class="lyrics">'+esc(d.lyrics)+'</p></details>'
       + '</article>';
   }).join('');
